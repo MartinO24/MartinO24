@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Martin Ollinen 👋
 
-<!--
-**MartinO24/MartinO24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems engineer based in Malmö, Sweden, with 9+ years in systems engineering, cloud architecture and automation. I build AI agents and automation that run in production.
 
-Here are some ideas to get you started:
+**What I work with**
+- **AI & agents:** Python, FastAPI, LangChain, LangGraph, Azure OpenAI, Vertex AI
+- **Cloud:** GCP (Cloud Run, BigQuery, Firestore), Azure (AI Foundry, Functions), Docker, Terraform
+- **Automation:** UiPath, Power Platform
+- **Apps:** TypeScript, React, C#/.NET, Flutter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Featured projects**
+- [BarkBack](https://github.com/MartinO24/BarkBack): a TypeScript app with a backend and a frontend
+- [PizzaSpecial](https://github.com/MartinO24/PizzaSpecial): a homepage concept in HTML
+
+📫 martin.ollinen@gmail.com
